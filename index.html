@@ -111,6 +111,17 @@ button.net.down #netDot{background:#9aa5a0}
 button.net.down{color:var(--mut)}
 button.net.off #netDot{background:#c0392b}
 button.net.off{border-color:#c0392b;color:#c0392b}
+
+/* A-071 (1.5.10): the commands table must fit a phone: one row per card, badge visible, actions stacked. */
+@media (max-width:640px){
+ .cmdtbl{display:block}
+ .cmdtbl tbody,.cmdtbl tr,.cmdtbl td{display:block;width:auto}
+ .cmdtbl tr{border-bottom:1px solid var(--bd);padding:.45rem 0}
+ .cmdtbl td{border:0;padding:.18rem .1rem;text-align:start}
+ .cmdtbl td:first-child{font-weight:700}
+ .cmdtbl .acts{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.35rem}
+ .cmdtbl .acts .b{flex:1 1 auto;min-width:7.5rem}
+}
 </style>
 </head>
 <body>
@@ -1145,10 +1156,10 @@ button.net.off{border-color:#c0392b;color:#c0392b}
     for (const l of Object.keys(o)) Object.assign(T[l] = T[l] || {}, o[l]);
   }
   extend({
-    ar: { fileTooBig: "الملف كبير جدا", errPrefix: "خطأ: ", notBpsBackup: "هذا الملف ليس نسخة احتياطية لبرنامج BPS", brandNote: "الهوية البصرية: لوحة ألوان المؤلف معدّلة التباين لسهولة القراءة. الشعار: تصميم أصلي للمؤلف.", idMissing: "أدخل المعرف والعنوان", tag_starter: "مساعد", tag_owner: "المالك", collImported: "تم استيراد {n} برومبتا", libRef: "مزج مراجع من المكتبة", libRefHint: "عند التوليد تُضاف تلقائيا حتى برومبتان من مكتبتك قريبان من وصفك (النسخة المحسّنة عند وجودها) كمواد مرجعية في السياق.", libRefTag: "مرجع من المكتبة" },
-    en: { fileTooBig: "File too large", errPrefix: "Error: ", notBpsBackup: "Not a Prompt Studio backup", brandNote: "Visual identity: the author brand palette, contrast-adjusted for readability. Logo: original design by the author.", idMissing: "Enter the ID and the title", tag_starter: "starter", tag_owner: "owner", collImported: "Imported {n} prompts", libRef: "Blend library references", libRefHint: "On generate, up to two library prompts close to your description are added automatically (the improved version when one exists) as reference materials in the context.", libRefTag: "Library reference" },
-    fr: { fileTooBig: "Fichier trop volumineux", errPrefix: "Erreur : ", notBpsBackup: "Ce n’est pas une sauvegarde Prompt Studio", brandNote: "Identité visuelle : palette de l’auteur, contraste ajusté pour la lisibilité. Logo : design original de l’auteur.", idMissing: "Saisissez l’ID et le titre", tag_starter: "assistant", tag_owner: "propriétaire", collImported: "{n} prompts importés", libRef: "Fusionner des références de la bibliothèque", libRefHint: "À la génération, jusqu’à deux prompts proches de votre description sont ajoutés automatiquement (la version améliorée si elle existe) comme références dans le contexte.", libRefTag: "Référence de la bibliothèque" },
-    es: { fileTooBig: "Archivo demasiado grande", errPrefix: "Error: ", notBpsBackup: "No es una copia de seguridad de Prompt Studio", brandNote: "Identidad visual: paleta del autor con contraste ajustado para legibilidad. Logo: diseño original del autor.", idMissing: "Introduce el ID y el título", tag_starter: "asistente", tag_owner: "propietario", collImported: "{n} prompts importados", libRef: "Combinar referencias de la biblioteca", libRefHint: "Al generar, se añaden automáticamente hasta dos prompts de tu biblioteca cercanos a tu descripción (la versión mejorada si existe) como referencias en el contexto.", libRefTag: "Referencia de la biblioteca" }
+    ar: { fileTooBig: "الملف كبير جدا", errPrefix: "خطأ: ", notBpsBackup: "هذا الملف ليس نسخة احتياطية لبرنامج BPS", brandNote: "الهوية البصرية: لوحة ألوان المؤلف معدّلة التباين لسهولة القراءة. الشعار: تصميم أصلي للمؤلف.", idMissing: "أدخل المعرف والعنوان", tag_starter: "مساعد", tag_owner: "المالك", collImported: "تم استيراد {n} برومبتا", libRef: "مزج مراجع من المكتبة", libRefHint: "عند التوليد تُضاف تلقائيا حتى برومبتان من مكتبتك قريبان من وصفك (النسخة المحسّنة عند وجودها) كمواد مرجعية في السياق.", libRefTag: "مرجع من المكتبة", markVerified: "تعليم كمتحقق", markUnverified: "تعليم كغير متحقق" },
+    en: { fileTooBig: "File too large", errPrefix: "Error: ", notBpsBackup: "Not a Prompt Studio backup", brandNote: "Visual identity: the author brand palette, contrast-adjusted for readability. Logo: original design by the author.", idMissing: "Enter the ID and the title", tag_starter: "starter", tag_owner: "owner", collImported: "Imported {n} prompts", libRef: "Blend library references", libRefHint: "On generate, up to two library prompts close to your description are added automatically (the improved version when one exists) as reference materials in the context.", libRefTag: "Library reference", markVerified: "Mark as verified", markUnverified: "Mark as unverified" },
+    fr: { fileTooBig: "Fichier trop volumineux", errPrefix: "Erreur : ", notBpsBackup: "Ce n’est pas une sauvegarde Prompt Studio", brandNote: "Identité visuelle : palette de l’auteur, contraste ajusté pour la lisibilité. Logo : design original de l’auteur.", idMissing: "Saisissez l’ID et le titre", tag_starter: "assistant", tag_owner: "propriétaire", collImported: "{n} prompts importés", libRef: "Fusionner des références de la bibliothèque", libRefHint: "À la génération, jusqu’à deux prompts proches de votre description sont ajoutés automatiquement (la version améliorée si elle existe) comme références dans le contexte.", libRefTag: "Référence de la bibliothèque", markVerified: "Marquer comme vérifié", markUnverified: "Marquer comme non vérifié" },
+    es: { fileTooBig: "Archivo demasiado grande", errPrefix: "Error: ", notBpsBackup: "No es una copia de seguridad de Prompt Studio", brandNote: "Identidad visual: paleta del autor con contraste ajustado para legibilidad. Logo: diseño original del autor.", idMissing: "Introduce el ID y el título", tag_starter: "asistente", tag_owner: "propietario", collImported: "{n} prompts importados", libRef: "Combinar referencias de la biblioteca", libRefHint: "Al generar, se añaden automáticamente hasta dos prompts de tu biblioteca cercanos a tu descripción (la versión mejorada si existe) como referencias en el contexto.", libRefTag: "Referencia de la biblioteca", markVerified: "Marcar como verificado", markUnverified: "Marcar como sin verificar" }
   });
   extend({
     ar: { netOnline: "متصل", netOffline: "غير متصل", netStopped: "الإنترنيت موقوف", netHint: "مؤشر الاتصال: اضغط للسماح للبرنامج باستعمال الإنترنيت أو لإيقافه. عند الإيقاف لا يُرسل البرنامج ولا يفتح شيئا.", netBlocked: "الإنترنيت موقوف من الأعلى. أعد تشغيله لفتح المواقع أو الإرسال.", netOn: "سُمح للبرنامج باستعمال الإنترنيت", netOff: "توقف استعمال الإنترنيت: لا يُرسل ولا يفتح شيئا" },
@@ -1168,6 +1179,13 @@ button.net.off{border-color:#c0392b;color:#c0392b}
     if (!m) return c;
     return m[l === "ary" ? "ar" : l] || m.en || c;
   };
+  var GEN = {
+    ar: { roleIntro: "أنت خبير في {roles}. اعمل بصرامة مهنية واذكر افتراضاتك بوضوح.", andWord: " و" },
+    en: { roleIntro: "You are an expert in {roles}. Work with professional rigor and state your assumptions.", andWord: " and " },
+    fr: { roleIntro: "Vous êtes un expert en {roles}. Travaillez avec rigueur professionnelle et indiquez vos hypothèses.", andWord: " et " },
+    es: { roleIntro: "Eres un experto en {roles}. Trabaja con rigor profesional y declara tus supuestos.", andWord: " y " }
+  };
+  var gen = (lang, key) => (GEN[lang] || GEN.ar)[key];
 
   // js/engine.js
   var engine_exports = {};
@@ -1182,6 +1200,7 @@ button.net.off{border-color:#c0392b;color:#c0392b}
     findDuplicates: () => findDuplicates,
     langName: () => langName,
     normCmd: () => normCmd,
+    referenceBlock: () => referenceBlock,
     safeName: () => safeName,
     suggestCommands: () => suggestCommands,
     suggestPrompts: () => suggestPrompts,
@@ -1222,28 +1241,39 @@ button.net.off{border-color:#c0392b;color:#c0392b}
   }
   var LANGNAME = { ar: "Arabic", ary: "Moroccan Darija (Arabic script)", en: "English", fr: "French", es: "Spanish" };
   var langName = (c) => LANGNAME[c] || c;
-  function buildPrompt(f, framework = DEFAULT_FRAMEWORK, uiLang = "en") {
+  var LNAME = {
+    en: { ar: "Arabic", ary: "Moroccan Darija", en: "English", fr: "French", es: "Spanish" },
+    ar: { ar: "العربية", ary: "الدارجة المغربية", en: "الإنجليزية", fr: "الفرنسية", es: "الإسبانية" },
+    fr: { ar: "l'arabe", ary: "le darija marocain", en: "l'anglais", fr: "le français", es: "l'espagnol" },
+    es: { ar: "árabe", ary: "dariya marroquí", en: "inglés", fr: "francés", es: "español" }
+  };
+  var RESP = { en: "Respond in: ", ar: "أجب بـ: ", fr: "Répondez en : ", es: "Responde en: " };
+  var SEC = { en: { cmd: "COMMANDS", notes: "NOTES" }, ar: { cmd: "الأوامر", notes: "ملاحظات" }, fr: { cmd: "COMMANDES", notes: "NOTES" }, es: { cmd: "COMANDOS", notes: "NOTAS" } };
+  var CTX = { en: { c: "Constraints: ", p: "Target platform: " }, ar: { c: "قيود: ", p: "المنصة المستهدفة: " }, fr: { c: "Contraintes : ", p: "Plateforme cible : " }, es: { c: "Restricciones: ", p: "Plataforma objetivo: " } };
+  var pick = (m, l) => m[l] || m.en;
+  function buildPrompt(f, framework = DEFAULT_FRAMEWORK, plang = "en") {
+    const L = plang === "ary" ? "ar" : plang || "en";
     const parts = [];
     const add = (key, body) => {
       const fw = framework.find((x) => x.key === key);
-      if (body && body.trim()) parts.push(`## ${fw?.label[uiLang] || fw?.label.en || key}
+      if (body && body.trim()) parts.push(`## ${fw?.label[L] || fw?.label.en || key}
 ${body.trim()}`);
     };
     add("role", f.role);
     add("task", f.task);
     let ctx = f.context || "";
-    if (f.restrictions) ctx += (ctx ? "\n" : "") + "Constraints: " + f.restrictions;
-    if (f.platform) ctx += (ctx ? "\n" : "") + "Target platform: " + f.platform;
+    if (f.restrictions) ctx += (ctx ? "\n" : "") + pick(CTX, L).c + f.restrictions;
+    if (f.platform) ctx += (ctx ? "\n" : "") + pick(CTX, L).p + f.platform;
     add("context", ctx);
     let out = f.output || "";
-    if (f.lang) out += (out ? "\n" : "") + "Respond in: " + langName(f.lang) + ".";
+    if (f.lang) out += (out ? "\n" : "") + pick(RESP, L) + pick(LNAME, L)[f.lang] + ".";
     add("output", out);
     for (const fw of framework) {
-      if (!["role", "task", "context", "output"].includes(fw.key) && f.custom?.[fw.key]?.trim()) parts.push(`## ${fw.label[uiLang] || fw.label.en || fw.key}
+      if (!["role", "task", "context", "output"].includes(fw.key) && f.custom?.[fw.key]?.trim()) parts.push(`## ${fw.label[L] || fw.label.en || fw.key}
 ${f.custom[fw.key].trim()}`);
     }
-    if (f.commands?.length) parts.push("## COMMANDS\n" + f.commands.join("\n"));
-    if (f.extra) parts.push("## NOTES\n" + f.extra.trim());
+    if (f.commands?.length) parts.push("## " + pick(SEC, L).cmd + "\n" + f.commands.join("\n"));
+    if (f.extra) parts.push("## " + pick(SEC, L).notes + "\n" + f.extra.trim());
     return parts.join("\n\n");
   }
   var VAGUE = /\b(something|stuff|things?|good|nice|etc|whatever|somehow|best)\b|شيء|حاجة|مزيان|أشياء|truc|chose|algo|cosa/i;
@@ -1294,28 +1324,101 @@ ${f.custom[fw.key].trim()}`);
     }
     return [...m.values()].filter((v) => v.length > 1);
   }
+  var STOP = new Set("the and for with that this from your you are was were have has had not but all any can will one two our out into about need want make made use using used how what when where which who why its his her their them they she him also more most some such than then there these those very just only over after before because been being both does did doing each other own same should would could must may might upon off per via end new get got let still within without across many much few على الى إلى عن مع هذا هذه ذلك تلك التي الذي كان كانت لم لن قد ما لا هل ثم أو ان أن إن كل بعض حتى بين عند لكن هو هي هم نحن أنت انا أنا يكون تكون التى وكذلك أيضا ايضا حيث كما بها به له لها فيه فيها منه منها عليه عليها اذا إذا".split());
+  var normWord = (w) => (w || "").toLowerCase().replace(/[\u064B-\u0652\u0670\u0640\u06D6-\u06ED]/g, "").replace(/[\u0623\u0625\u0622\u0671]/g, "ا").replace(/\u0649/g, "ي").replace(/\u0629/g, "ه").replace(/\u0624/g, "و").replace(/\u0626/g, "ي");
+  var stem = (w) => {
+    let x = w;
+    const pre = ["وال", "بال", "كال", "فال", "ال", "لل", "و", "ف", "ب", "ل", "ك"];
+    for (const p of pre) {
+      if (x.startsWith(p) && x.length - p.length >= 3) {
+        x = x.slice(p.length);
+        break;
+      }
+    }
+    if (/^[a-z]+$/.test(x) && x.length > 4 && x.endsWith("s")) x = x.slice(0, -1);
+    return x;
+  };
+  function tokens(text) {
+    const out = /* @__PURE__ */ new Set();
+    for (const raw of String(text || "").toLowerCase().split(/[^\p{L}\p{N}]+/u)) {
+      const w = normWord(raw);
+      if (w.length > 2 && !STOP.has(w) && !/^\d+$/.test(w)) {
+        out.add(w);
+        out.add(stem(w));
+      }
+    }
+    return out;
+  }
+  var SKIPTAG = /* @__PURE__ */ new Set(["owner", "starter", "improved", "imported", "example", "الدفعة"]);
   function suggestPrompts(text, prompts, limit = 2) {
+    const req = tokens(text);
+    if (!req.size) return [];
     const cats = detectCategories(text);
-    const t2 = (text || "").toLowerCase();
-    const words = t2.split(/[^\p{L}\p{N}]+/u).filter((w) => w.length > 3);
-    const SKIP = /* @__PURE__ */ new Set(["owner", "starter", "improved", "imported", "example"]);
+    const catWords = /* @__PURE__ */ new Set();
+    for (const c of cats) for (const w of CATEGORIES[c] || []) catWords.add(normWord(w));
     const scored = [];
     for (const p of prompts) {
-      const pt = (p.tags || []).filter((x) => !SKIP.has(x) && !x.startsWith("الدفعة"));
-      let s = 0;
-      for (const c of cats) if (pt.includes(c)) s += 3;
-      const tb = ((p.title || "") + " " + (p.body || "").slice(0, 500)).toLowerCase();
-      for (const w of words) if (tb.includes(w)) s += 1;
-      if (s > 0) scored.push([s, p]);
+      const tags = new Set((p.tags || []).filter((x) => !SKIPTAG.has(x) && !String(x).startsWith("الدفعة")).map(normWord));
+      const T3 = tokens(p.title || ""), B = tokens((p.body || "").slice(0, 1500));
+      let th = 0, bh = 0;
+      for (const w of req) {
+        if (T3.has(w)) th++;
+        else if (B.has(w)) bh++;
+      }
+      let titleCat = 0, bodyCat = 0;
+      for (const cw of catWords) {
+        if (T3.has(cw)) titleCat++;
+        else if (B.has(cw)) bodyCat++;
+      }
+      const tagCat = cats.filter((c) => tags.has(normWord(c))).length;
+      const s = th * 4 + Math.min(titleCat, 2) * 6 + Math.min(tagCat, 2) * 4 + Math.min(bodyCat, 2) * 2 + Math.min(bh, 3);
+      if (s >= 6 && (th >= 1 || titleCat >= 1 || tagCat >= 1)) scored.push([s, p]);
     }
     scored.sort((a, b) => b[0] - a[0]);
     const out = [];
-    for (const [, p] of scored) {
+    for (const [s, p] of scored) {
       if (prompts.some((q) => q.id === p.id + "-v2")) continue;
+      if (out.length && (s < 14 || s < scored[0][0] * 0.75)) break;
       out.push(p);
       if (out.length >= limit) break;
     }
     return out;
+  }
+  var REF = { en: "Library reference", ar: "مرجع من المكتبة", fr: "Référence de la bibliothèque", es: "Referencia de la biblioteca" };
+  function lineScript(line) {
+    const ar = (line.match(/[\u0600-\u06FF]/g) || []).length, la = (line.match(/[A-Za-z]/g) || []).length;
+    if (!ar && !la) return "neutral";
+    return ar > la ? "ar" : "latin";
+  }
+  function referenceBlock(p, plang) {
+    const L = plang === "ary" ? "ar" : plang || "en";
+    const want = L === "ar" ? "ar" : "latin";
+    const keep = [];
+    for (const line of String(p.body || "").split("\n")) {
+      if (/^\s*-{3,}\s*$/.test(line)) continue;
+      if (/^#{1,6}\s*(الترجمة العربية|Arabic translation|traduction arabe|traducción al árabe)/i.test(line)) continue;
+      const sc = lineScript(line);
+      if (sc === "neutral" || sc === want) keep.push(line);
+    }
+    const out = [];
+    for (let i = 0; i < keep.length; i++) {
+      if (/^#{1,6}\s/.test(keep[i])) {
+        let j = i + 1;
+        while (j < keep.length && !keep[j].trim()) j++;
+        if (j >= keep.length || /^#{1,6}\s/.test(keep[j])) continue;
+      }
+      out.push(keep[i]);
+    }
+    let txt = out.join("\n").replace(/\n{3,}/g, "\n\n").trim();
+    if (txt.length > 700) {
+      txt = txt.slice(0, 700);
+      const cut = txt.lastIndexOf(" ");
+      if (cut > 400) txt = txt.slice(0, cut);
+      txt += " …";
+    }
+    if (txt.trim().length < 60) return null;
+    const title = p.title && lineScript(p.title) === want ? p.title : "";
+    return { name: REF[L] + (title ? ": " + title : ""), text: txt };
   }
   function suggestCommands(text, cmds, limit = 8) {
     const cats = detectCategories(text);
@@ -2922,12 +3025,21 @@ Validation: ${s.validation}`).join("\n\n");
     CH("A-057", "Studio: platform copy-and-open row moved above the result box", "Owner Dec 7 18:09 (he notices no internet button; asks whether linking is automatic): the open-site row existed since A-056 but sat under the result textarea and the analysis box, landing below the fold on laptop screens right after generation. Fixed: the platform picker + Copy prompt and open platform + Open site now render at the top of the result card, visible before and after generating without scrolling. No automatic internet linking exists anywhere by design: the app is offline-first; the only route is manual copy-and-open from this row or the per-site Open site button in Platforms. The Link/Unlink toggle there is a manual marker (tag + audit log entry), not a connection - reported to the owner. Test: tests/e2e_p34.cjs (row above the result box, visible without scrolling at 1366x768 after generation, still copies and opens).", "Owner Dec 7 18:09: no visible internet/open button after generating", "studio,platforms", "A-056", "done", "tested", "1.5.7"),
     CH("A-058", "Internet state pill + app-level internet switch in the top bar", "Owner Dec 7 18:57 (approved the proposal as written): a always-visible pill in the header shows the real connection state (Online green / Offline grey, from navigator.onLine + online/offline events) and acts as the app internet switch. Tapping it stops the app from using the internet: the daily stats ping and the anonymous feedback/suggestion form send nothing, the copy-and-open and open-site buttons and the feedback WhatsApp buttons open nothing (a calm toast says internet is switched off above), and the optional AI send and Google Drive connect/backup/restore refuse until re-enabled. The choice persists in settings (default: allowed). The switch cannot cut the device internet itself - it only stops this app, which is what was promised to the owner. The support WhatsApp contact link in the license card stays always available (requesting an activation code must never be blocked). New module js/net.js; sendStats double-gated inside stats.js as defense in depth. Test: tests/e2e_p35.cjs (pill states, offline emulation, switch blocks every open/send incl. on file://, persistence across reload).", "Owner Dec 7 18:57: visible connected/not-connected indicator plus an allow/stop internet switch; when stopped the app sends and opens nothing", "header,stats,about,studio,platforms,ai,re,drive,i18n", "A-057", "done", "tested", "1.5.8"),
     CH("A-061", "Clock-rollback protection for time-limited activated codes", "Owner Dec 8 (approved the proposal as written): if the device clock goes back more than one day while a time-limited activation code (monthly, half-yearly, yearly, custom) is active, the app returns to renewing-limits mode and the About card shows a clear message: correct the device date and time and full activation returns by itself. One-day tolerance (same as the Hissab app) so a device whose clock drifts after a battery loss is never locked by mistake. Permanent codes carry no expiry and are unaffected. Data stays untouched throughout; nothing is deleted. Test: tests/e2e_p36.cjs (rollback locks with message, clock correction self-restores, permanent code immune, data intact).", "Owner Dec 8: add the Hissab clock protection to the prompt program for time-limited codes only", "license,about,i18n", "A-058", "done", "tested", "1.5.9"),
+    CH("A-072", "v1.5.11: library references follow the prompt language and must be relevant", 'Owner report after an independent test (Dec 10): with "Blend library references" on (the default) the injected reference carried the other language (an Arabic prompt got an English role line from the seed, an English prompt got an Arabic reference label), and the matcher picked unrelated seeds (a PDF-to-digital prompt and a CV prompt for a parent reminder email). Fixed: the reference block is now built per prompt language from the seed text (lines in the other language, the Arabic-translation heading and dangling headings are dropped; a reference with under 60 characters of usable text is skipped), so an Arabic prompt carries no Latin sentence and an English prompt no Arabic sentence. Matching now uses category tags and category keywords plus whole-word tokens (Arabic prefixes ال/بال/لل/و/ل/ب stripped, Latin plurals), needs a title or category signal, and injects nothing when nothing is clearly related; the second reference needs a clearly stronger score. Also: the "Constraints:" and "Target platform:" context prefixes follow the prompt language, and the commands table button now says what it does ("Mark as unverified" / "تعليم كغير متحقق", Arabic and English, plus FR/ES) instead of repeating the badge word. Tests: /tmp/t511.cjs 15 checks (AR/EN x blend on/off, the two failing cases, first click, search, phone table, badges, counts, v1.5.11, console clean); e2e_p31 and e2e updated for the prompt-language selector.', "Owner Dec 10 (independent test): reference must not mix languages and must be relevant; fix and ship v1.5.11", "engine,app,i18n,tests", "A-071", "done", "tested", "1.5.11"),
+    CH("A-071", "v1.5.10: six live-site fixes", 'Owner report Dec 10: (1) the Generate button ignored the first click; (2) the commands search did nothing; (3) generated prompts mixed languages (headings, role sentence and library-reference label followed the interface language instead of the prompt language); (4) the commands table did not fit a 390 px phone; (5) all 171 commands showed "Unverified", including his own 95; (6) README.md at the Pages URL shows raw markdown. Fixed 1-5: the button fires on pointerdown/keydown with a short lock, search filters on input, every prompt label follows the prompt-language selector, the phone table becomes stacked cards with the badge visible and actions inside the card, and a one-time migration marks his own commands verified (the 76 starters stay marked). Item 6 parked by the owner (nothing links to README.md); a rendered README.html is prepared for a later update. No layout, colours, logo or organisation changed.', "Owner Dec 10: fix the six defects and ship v1.5.10 without touching the v1.5.9 files", "app,engine,i18n,styles,app2", "A-070", "done", "tested", "1.5.10"),
     CH("A-064", "User manual: activation and license section + test-guide/license-text alignment", "Owner Dec 8 (final consistency pass before publishing): the user manual had no activation section at all. New section 16 Activation and license in all 4 languages (in-app manual + generated docs/USER_MANUAL_<lang>.md): 30-day full trial, renewing limits after, device-bound activation codes (device code in About with copy button), every copy accepts codes directly since v1.5.9 (auto-embedded verification key), reinstall/wipe/new-device needs a new code with data kept, clock-rollback pause and self-restore, honest light-protection note. Later sections renumbered 17-20 with their examples. Test guide step 30 corrected: it still described the retired stamped-copy flow (BENSBIH_PROMPT_STUDIO_licensed.html); it now states every copy rejects wrong codes and accepts the right device-bound code. Trial license texts (EN/AR, deliverable + public package) gained clause 10 Clock integrity describing the shipped rollback behavior; still DRAFT for lawyer review before any sale. Version stays 1.5.9. Test: full battery rerun; guide shots regenerated on a keyed v1.5.9 build.", "Owner Dec 8: re-analyze everything for gaps after the clock-protection and auto-embed decisions; fix gaps directly", "manual,i18n,docs,license,tests", "A-061", "done", "tested", "1.5.9"),
     CH("A-056", "Feedback discoverability fix + open-site buttons", "Owner Dec 7 16:17 (on his PC the internet-link button and the feedback place do not appear): both existed but were hard to find - the feedback card was the 4th card in About, below the fold on laptop screens, and the dashboard had no tile for it. Fixed: the feedback card now renders right after the app-info card in About (visible without scrolling); the dashboard gained a feedback tile (4 languages) that opens About and scrolls straight to the card; every platform card in Platforms and the keyless row in AI (optional) gained a direct Open site button next to copy-and-open. Test: tests/e2e_p33.cjs (tile present in 4 languages, click lands on the card, card order in About, open-site buttons present).", "Owner Dec 7 16:17: link button and feedback place not visible", "about,dashboard,platforms,ai,i18n,tests", "A-055", "done", "tested", "1.5.6"),
     CH("A-055", "Owner prompts restructured: English original first, his Arabic kept intact below", "Owner Dec 7 15:44 (نعم بالتأكيد... الأصل الانجليزي) + 15:46 (command codes never translated): his Arabic-authored prompts translated to faithful English as the ORIGINAL/primary text; his exact Arabic preserved verbatim below under a marked section. Command codes at the start (e.g. /VIP-PROPOSAL, /NEW-INVOICE) stay in their original language and are never translated; when the interface is Arabic everything shows in Arabic except prompts, which show the English original with the Arabic translation below. 20 prompts updated: 16 fully translated, product-grid-en gained the Arabic header, cv-builder/task-manager/qr-studio had their Arabic intro lines translated into the English part; 5 already-English master prompts unchanged (landing-center Arabic is website content, slide-deck-glass-v2 already had الترجمة العربية, image-realism-v2 and vip-workflow-v2 already bilingual). Starter prompts (assistant-written) left Arabic-first. seed20 updates only unedited copies on existing installs and archives the old body in versions; his edits always win. Test: tests/e2e_p32.cjs (EN-first check, Arabic-original byte-identical, placeholders and slash codes preserved).", "Owner Dec 7: his prompts become English-original with his Arabic kept below as the translation; command codes never translated", "prompts,seeds,i18n,tests", "A-054", "done", "tested", "1.5.5"),
     CH("A-054", "Generator blends library prompts as references + personal-data re-scan", "Owner Dec 7 15:28 (library requirements): new studio option Blend library references (on by default): on generate, up to two library prompts closest to the description are appended to the context as reference materials; when an improved -v2 version exists the original is never blended. engine.suggestPrompts scores by detected categories + keyword overlap, skipping batch labels and meta tags. Checkbox per generation, hint text, all 4 languages. Personal-data re-scan: his phone +212659517420 and similar patterns checked inside every prompt BODY across all seeds: zero hits (only the agreed feedback contact route outside prompt bodies). Test: tests/e2e_p31.cjs (blend on/off, improved-wins, FR/ES/AR spot checks).", "Owner Dec 7 15:28: generator can blend library prompts automatically as an information source, original or improved version; re-check prompt bodies for his phone number", "engine,studio,i18n,tests", "A-053", "done", "tested", "1.5.4")
   ];
   async function migrate(db) {
+    if (!(await db.get("settings", "ownerverified"))?.v) {
+      for (const c of await db.all("commands")) if (c.source === "owner" && c.status === "unverified") {
+        c.status = "verified";
+        await db.put("commands", c);
+      }
+      await db.put("settings", { id: "ownerverified", v: true });
+    }
     if (!(await db.get("settings", "seed2"))?.v) {
       for (const r of EXTRA_ROLES) if (!await db.get("roles", r.id)) await db.put("roles", r);
       await db.put("settings", { id: "seed2", v: true });
@@ -2994,7 +3106,7 @@ Validation: ${s.validation}`).join("\n\n");
           if (await db.get("commands", id)) continue;
           const CAT_FT = { "Advanced Image and Design": "image", "Programming and Development": "code", "Education and Training": "task" };
           const f = guessFtype(c.cmd) || CAT_FT[c.cat] || "";
-          await db.put("commands", { id, cmd: c.cmd, original: c.cmd, desc: c.desc, cat: c.cat, catKeys: CMD_CAT_KEYS[c.cat] || [], ftype: f, ftypeAuto: !!f, status: "unverified", source: "owner", builtin: false });
+          await db.put("commands", { id, cmd: c.cmd, original: c.cmd, desc: c.desc, cat: c.cat, catKeys: CMD_CAT_KEYS[c.cat] || [], ftype: f, ftypeAuto: !!f, status: "verified", source: "owner", builtin: false });
         }
       } catch (e) {
         console.warn("owner commands seed failed", e);
@@ -3459,7 +3571,7 @@ Validation: ${s.validation}`).join("\n\n");
     function collections(v) {
       const name = h2("input", { "aria-label": T3("name"), dir: "auto" });
       const list = h2("div");
-      const pick = libPickC();
+      const pick2 = libPickC();
       function libPickC() {
         const sel = [];
         const box = h2("div", { class: "chips" }, ...S2.prompts.map((p) => h2("button", { type: "button", class: "chip", "aria-pressed": false, on: { click: (ev) => {
@@ -3477,7 +3589,7 @@ Validation: ${s.validation}`).join("\n\n");
           { class: "card" },
           h2("h3", {}, c.name + " (" + c.promptIds.length + ")"),
           h2("button", { class: "b s", type: "button", on: { click: async () => {
-            c.promptIds = [...new Set(c.promptIds.concat(pick.sel))];
+            c.promptIds = [...new Set(c.promptIds.concat(pick2.sel))];
             await db.put("collections", c);
             draw();
           } } }, T3("addToColl")),
@@ -3501,10 +3613,10 @@ Validation: ${s.validation}`).join("\n\n");
         h2("h2", {}, T3("collections")),
         field2(T3("name"), name),
         h2("p", { class: "mut" }, T3("pick")),
-        pick.box,
+        pick2.box,
         h2("button", { class: "b", type: "button", on: { click: async () => {
           if (!name.value.trim()) return;
-          await db.put("collections", { id: db.uid(), name: name.value.trim(), promptIds: pick.sel.slice() });
+          await db.put("collections", { id: db.uid(), name: name.value.trim(), promptIds: pick2.sel.slice() });
           name.value = "";
           draw();
         } } }, T3("newColl")),
@@ -3836,8 +3948,8 @@ Validation: ${s.validation}`).join("\n\n");
     const tip = (k) => h2("details", { class: "tip" }, h2("summary", { "aria-label": "?" }, "?"), h2("span", {}, tipFor(S2.ui, k)));
     const openBar = () => {
       const sel = h2("select", { "aria-label": T3("chooseP") }, ...S2.plats.map((p) => h2("option", { value: p.url }, p.name)));
-      const pick = S2.plats.find((p) => p.name === S2.form.platform);
-      if (pick) sel.value = pick.url;
+      const pick2 = S2.plats.find((p) => p.name === S2.form.platform);
+      if (pick2) sel.value = pick2.url;
       return h2(
         "div",
         { class: "card" },
@@ -3919,7 +4031,7 @@ Validation: ${s.validation}`).join("\n\n");
       const nm = (t2) => t2[ui] || t2.en;
       v.append(h2("div", { class: "card" }, h2("h2", {}, T3("re")), h2("p", { class: "mut" }, T3("reNote"))));
       const body = h2("div");
-      const pick = (t2) => {
+      const pick2 = (t2) => {
         body.replaceChildren();
         const guide = h2("p", { class: "mut" }, t2.guide[ui] || t2.guide.en);
         const ta = h2("textarea", { rows: 12, dir: "auto", "data-t": "re-prompt", "aria-label": T3("rePrompt") });
@@ -3960,7 +4072,7 @@ Validation: ${s.validation}`).join("\n\n");
       v.append(h2("div", { class: "chips", role: "group" }, ...RE_TYPES.map((t2, i) => h2("button", { type: "button", class: "chip", "data-t": "re-type", on: { click: (ev) => {
         body.parentNode.querySelectorAll("[data-t=re-type]").forEach((x) => x.classList.remove("on"));
         ev.target.classList.add("on");
-        pick(t2);
+        pick2(t2);
       } } }, nm(t2)))), body);
       v.append(h2(
         "div",
@@ -4680,7 +4792,7 @@ Validation: ${s.validation}`).join("\n\n");
   }
 
   // js/app.js
-  var VERSION = "1.5.9";
+  var VERSION = "1.5.11";
   var V2 = {};
   var deferredInstall = null;
   window.addEventListener("beforeinstallprompt", (e) => {
@@ -4870,16 +4982,23 @@ Validation: ${s.validation}`).join("\n\n");
       S.mode = m;
       render();
     } } }, T2(m))));
-    const desc = bindInput(h("textarea", { id: "desc", rows: 4, on: { change: () => render() } }), "desc");
-    const cats = detectCategories(f.desc || "");
-    const roleList = S.showAll ? S.roles : suggestRoles(f.desc || "", S.roles);
-    const cmdList = S.showAll ? S.cmds : suggestCommands(f.desc || "", S.cmds);
-    const chip = (arr, sel, labelf, key) => h("div", { class: "chips" }, ...arr.map((x) => h("button", { type: "button", class: "chip" + (sel.includes(x.id) ? " on" : ""), "aria-pressed": sel.includes(x.id), on: { click: () => {
+    const desc = bindInput(h("textarea", { id: "desc", rows: 4 }), "desc");
+    const chipBtns = (arr, sel, labelf) => arr.map((x) => h("button", { type: "button", class: "chip" + (sel.includes(x.id) ? " on" : ""), "aria-pressed": sel.includes(x.id), on: { click: () => {
       const i = sel.indexOf(x.id);
       i < 0 ? sel.push(x.id) : sel.splice(i, 1);
       S.form._dirty = 1;
       render();
-    } } }, labelf(x))));
+    } } }, labelf(x)));
+    const catsLine = h("p", { class: "mut" });
+    const roleChips = h("div", { class: "chips" }), cmdChips = h("div", { class: "chips" });
+    const refresh = () => {
+      const d = f.desc || "";
+      catsLine.textContent = T2("h_cat") + ": " + (detectCategories(d).join(", ") || "-");
+      roleChips.replaceChildren(...chipBtns(S.showAll ? S.roles : suggestRoles(d, S.roles), S.selRoles, (r) => roleName(r, S.ui)));
+      cmdChips.replaceChildren(...chipBtns(S.showAll ? S.cmds : suggestCommands(d, S.cmds), S.selCmds, (c) => c.cmd));
+    };
+    desc.addEventListener("change", refresh);
+    refresh();
     const left2 = h(
       "div",
       { class: "card" },
@@ -4889,13 +5008,13 @@ Validation: ${s.validation}`).join("\n\n");
       V2.tip?.("mode"),
       field(T2("describe"), desc),
       V2.tip?.("describe"),
-      h("p", { class: "mut" }, T2("h_cat") + ": " + (cats.join(", ") || "-")),
+      catsLine,
       h("h3", {}, T2("suggestedRoles")),
       V2.tip?.("roles"),
-      chip(roleList, S.selRoles, (r) => roleName(r, S.ui)),
+      roleChips,
       h("h3", {}, T2("suggestedCmds")),
       V2.tip?.("cmds"),
-      chip(cmdList, S.selCmds, (c) => c.cmd),
+      cmdChips,
       h("label", {}, h("input", { type: "checkbox", style: "width:auto", checked: S.showAll, on: { change: (ev) => {
         S.showAll = ev.target.checked;
         render();
@@ -4982,7 +5101,18 @@ Validation: ${s.validation}`).join("\n\n");
       ),
       field(T2("attachFile"), mFile)
     );
-    left2.append(h("button", { class: "b", type: "button", on: { click: generate } }, T2("generate")));
+    let genLock = 0;
+    const fireGen = () => {
+      const t2 = Date.now();
+      if (t2 - genLock < 250) return;
+      genLock = t2;
+      generate();
+    };
+    left2.append(h("button", { class: "b", type: "button", "data-t": "gen", on: { pointerdown: (ev) => {
+      if (!ev.button) fireGen();
+    }, keydown: (ev) => {
+      if (ev.key === "Enter" || ev.key === " ") fireGen();
+    } } }, T2("generate")));
     const right = h("div", { class: "card" }, h("h3", {}, T2("studio")));
     if (V2.openBar) right.append(V2.openBar());
     right.append(
@@ -5016,11 +5146,11 @@ Validation: ${s.validation}`).join("\n\n");
     let rs = roles2.length ? roles2 : auto ? suggestRoles(d, S.roles, 1) : [];
     const cmdObjs = S.selCmds.length ? S.selCmds.map((id) => S.cmds.find((c) => c.id === id)).filter(Boolean) : auto ? suggestCommands(d, S.cmds, 3) : [];
     const cmds = cmdObjs.map((c) => S.cmdIns === "natural" ? "- " + (c.desc || c.cmd) : S.cmdIns === "explain" ? "- " + c.cmd + (c.desc ? " — " + c.desc : "") : c.cmd);
-    const refs = S.form.libRef !== false && d ? suggestPrompts(d, S.prompts, 2) : [];
-    const mats = (S.form.mats || []).concat(refs.map((p) => ({ name: t(S.pl, "libRefTag") + ": " + (p.title || p.id), text: (p.body || "").slice(0, 1800) }))).map((m) => "[" + m.name + "]\n" + m.text).join("\n\n");
+    const refs = S.form.libRef !== false && d ? suggestPrompts(d, S.prompts, 2).map((p) => referenceBlock(p, S.pl)).filter(Boolean) : [];
+    const mats = (S.form.mats || []).concat(refs).map((m) => "[" + m.name + "]\n" + m.text).join("\n\n");
     const baseCtx = S.mode !== "auto" && f.context || "";
     const ctx = baseCtx + (mats ? (baseCtx ? "\n\n" : "") + mats : "");
-    const roleText = S.mode !== "auto" && f.role ? f.role : rs.length ? "You are an expert " + rs.map((r) => r.en).join(" and ") + ". Work with professional rigor and state your assumptions." : "";
+    const roleText = S.mode !== "auto" && f.role ? f.role : rs.length ? gen(S.pl, "roleIntro").replace("{roles}", rs.map((r) => roleName(r, S.pl)).join(gen(S.pl, "andWord"))) : "";
     S.out = buildPrompt({
       role: roleText,
       task: S.mode !== "auto" && f.task || d,
@@ -5032,7 +5162,7 @@ Validation: ${s.validation}`).join("\n\n");
       lang: S.pl,
       commands: cmds,
       custom: S.mode !== "auto" ? f.custom : void 0
-    }, S.fw, S.ui);
+    }, S.fw, S.pl);
     $("#out").value = S.out;
     showAnalysis();
   }
@@ -5248,14 +5378,14 @@ Validation: ${s.validation}`).join("\n\n");
         h("td", { dir: "ltr" }, h("code", {}, c.cmd)),
         h("td", {}, c.desc),
         h("td", {}, h("span", { class: "tag" + (c.status === "verified" ? "" : " warn") }, c.status === "verified" ? T2("verified") : T2("unverified"))),
-        h(
-          "td",
-          {},
+        h("td", { class: "actsCell" }, h(
+          "div",
+          { class: "acts" },
           h("button", { class: "b s", type: "button", on: { click: async () => {
             c.status = c.status === "verified" ? "unverified" : "verified";
             await put("commands", c);
             draw();
-          } } }, c.status === "verified" ? T2("unverified") : T2("verified")),
+          } } }, c.status === "verified" ? T2("markUnverified") : T2("markVerified")),
           h("button", { class: "b s", type: "button", on: { click: () => {
             if (!S.selCmds.includes(c.id)) S.selCmds.push(c.id);
             toast(c.cmd);
@@ -5267,7 +5397,7 @@ Validation: ${s.validation}`).join("\n\n");
               draw();
             }
           } } }, T2("delete"))
-        )
+        ))
       )));
       dups.replaceChildren(...findDuplicates(S.cmds).map((g) => h("p", { class: "tag warn" }, g.map((x) => x.cmd).join(" ≈ "))));
     };
@@ -5304,8 +5434,9 @@ Validation: ${s.validation}`).join("\n\n");
         h("h3", {}, T2("duplicates")),
         dups
       ),
-      h("div", { class: "card" }, h("table", {}, body))
+      h("div", { class: "card" }, h("table", { class: "cmdtbl" }, body))
     );
+    q.addEventListener("input", draw);
     draw();
   }
   function platforms(v) {
@@ -5715,8 +5846,7 @@ Validation: ${s.validation}`).join("\n\n");
     };
     await netRefresh();
     S.ui = (await get("settings", "ui"))?.v || ({ ar: "ar", fr: "fr", en: "en", es: "es" }[(navigator.language || "en").slice(0, 2).toLowerCase()] || "en");
-    S.pl = (await get("settings", "pl"))?.v || "ar";
-    S.cmdIns = (await get("settings", "cmdIns"))?.v || "symbol";
+    S.pl = (await get("settings", "pl"))?.v || S.ui;
     const u = $("#uiLang"), p = $("#promptLang");
     for (const [c, n] of UI_LANGS) u.append(h("option", { value: c }, n));
     for (const [c, n] of PROMPT_LANGS) p.append(h("option", { value: c }, n));

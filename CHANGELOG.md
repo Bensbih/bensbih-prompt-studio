@@ -2,6 +2,13 @@
 
 BENSBIH PROMPT STUDIO (BPS). Public summary of notable changes. The full internal log (numbered A-xxx records) is kept by the author.
 
+## 1.5.11 (2026-12-10)
+- Library references now come in the language of the prompt. With "Blend library references" on (the default), an Arabic prompt no longer carries an English sentence from a library prompt, and an English prompt no longer carries an Arabic one. The reference is built from the part of the library prompt that is written in the prompt language; if there is not enough of it, the reference is left out.
+- References are chosen by category and tags instead of shared words. A request that has no clearly related library prompt now gets no reference at all, instead of a wrong one (a PDF-to-digital prompt or a CV prompt for a parent reminder email, for example).
+- The commands screen button says what it does: "Mark as unverified" / "تعليم كغير متحقق" (also French and Spanish) instead of repeating the badge word next to it.
+- The "Constraints" and "Target platform" lines inside a generated prompt follow the prompt language too.
+- No layout, colours, logo or organisation were changed, and the 1.5.9 and 1.5.10 files are untouched. This release replaces `index.html` only (plus this change log).
+
 ## 1.5.9 (2026-12-08)
 - Activation: every copy of the program (the published link and the local HTML file) accepts device-bound activation codes directly. The copy carries only a public verification key; nothing secret is inside.
 - License: BPS Trial License (English and Arabic texts, draft pending lawyer review). Full 30-day trial, then core tools stay free and advanced tools keep working with renewing limits.
