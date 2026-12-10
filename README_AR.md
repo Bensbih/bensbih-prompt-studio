@@ -1,4 +1,4 @@
-# BENSBIH PROMPT STUDIO — النسخة 1.5.9
+# BENSBIH PROMPT STUDIO — النسخة 1.5.11
 
 إنشاء وتصميم وتطوير: محمد بنصبيح / Benyaze.Matique — تطوان، منذ 2003.
 

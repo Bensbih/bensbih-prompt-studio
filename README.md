@@ -1,6 +1,6 @@
 # BENSBIH PROMPT STUDIO: offline prompt workbench for AI
 
-Version 1.5.9 - edition of 8 December 2026 - by Formateur Bensbih Mohamed (الأستاذ محمد بنصبيح), Benyaze.Matique Training Center, Tétouan, Morocco (computer training since 2003)
+Version 1.5.11 - edition of 10 December 2026 - by Formateur Bensbih Mohamed (الأستاذ محمد بنصبيح), Benyaze.Matique Training Center, Tétouan, Morocco (computer training since 2003)
 
 Build, score, save and reuse the prompts you give to ChatGPT, Claude, Gemini, Canva and other AI tools. It runs in the browser as **one HTML file**, with no account and no server. Your data stays in your browser. Interface in **Arabic, French, English and Spanish** (a Moroccan Darija draft is included).
 
