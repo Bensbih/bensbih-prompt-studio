@@ -1,0 +1,477 @@
+[
+  {
+    "cmd": "/TINYHUMANS",
+    "desc": "أشخاص صغار جداً بجانب أجسام ضخمة",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/GIANTMODE",
+    "desc": "جعل الأشياء العادية عملاقة",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/MINIATUREWORLD",
+    "desc": "تحويل المشاهد إلى عوالم مصغرة دقيقة",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/ISOMETRIC",
+    "desc": "إنشاء منظور ثلاثي الأبعاد نظيف متساوي القياس",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/CUTAWAY",
+    "desc": "إظهار الجزء الداخلي للمباني أو الأجسام",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/EXPLODEDVIEW",
+    "desc": "فصل الأجزاء لإظهار طريقة التركيب والبناء",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/macro",
+    "desc": "تصوير مقرب جداً يبرز أدق التفاصيل الدقيقة",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/miniature",
+    "desc": "تحويل المشهد أو العنصر إلى نموذج مصغر",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/drone",
+    "desc": "عرض المشهد من زاوية تصوير جوية مرتفعة كالطائرات المسيّرة",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/LEGOIFY",
+    "desc": "إعادة إنشاء المشهد باستخدام مكعبات ليغو",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/PAPERCRAFT",
+    "desc": "تحويل المشهد إلى فن ورق طبقات",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/CLAY",
+    "desc": "تحويل العنصر إلى منحوتة من الطين أو الصلصال",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/CANDYVERSION",
+    "desc": "إعادة بناء كل شيء باستخدام الحلوى",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/GLASS",
+    "desc": "إعادة بناء العنصر بالكامل من الزجاج",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/GOLD",
+    "desc": "التحويل إلى نسخة فاخرة من الذهب",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/CRYSTAL",
+    "desc": "إنشاء نسخة بلورية شفافة",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/TOYVERSION",
+    "desc": "تحويل العنصر إلى لعبة قابلة للاقتناء",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/ACTIONFIGURE",
+    "desc": "إعادة إنشائه كدمية مجسمة واقعية",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/DOLLHOUSE",
+    "desc": "تحويل المشهد إلى بيت دمى مصغر",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/3d",
+    "desc": "تحويل العنصر أو المشهد إلى مجسم ثلاثي الأبعاد",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/recolor",
+    "desc": "تغيير ألوان العناصر أو الأجزاء في الصورة",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/outfit",
+    "desc": "تغيير الملابس أو الأزياء الظاهرة في الصورة",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/furnish",
+    "desc": "تأثيث المكان أو إضافة قطع الأثاث والديكور الداخلي",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/sticker",
+    "desc": "تحويل العنصر إلى ملصق (Sticker) بحواف واضحة",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/PIXELART",
+    "desc": "تحويل الصورة إلى فن بكسل رجعي",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/LOWPOLY",
+    "desc": "إنشاء نسخة هندسية منخفضة المضلعات",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/SKETCH",
+    "desc": "تحويل الصورة إلى رسم تخطيطي مرسوم باليد",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/BLUEPRINT",
+    "desc": "إنشاء رسم تقني بأسلوب المخططات الهندسية الزرقاء",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/WIREFRAME",
+    "desc": "إظهار العنصر كنموذج شبكي سلكي ثلاثي الأبعاد",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/NEON",
+    "desc": "تطبيق طابع نيون متوهج",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/anime",
+    "desc": "تحويل الصورة إلى أسلوب رسوم الأنمي الياباني",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/watercolor",
+    "desc": "تحويل المشهد إلى لوحة مرسومة بالألوان المائية",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/cartoon",
+    "desc": "تحويل الصورة إلى أسلوب كرتوني واضح",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/vector",
+    "desc": "تحويل التصميم إلى رسوم متجهة (Vector) حادة وقابلة للتكبير",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/lineart",
+    "desc": "تحويل الصورة إلى رسم بالخطوط فقط دون تظليل كامل",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/comic",
+    "desc": "تحويل المشهد إلى أسلوب القصص المصورة (كوميكس)",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/pixel",
+    "desc": "تطبيق طابع البكسلات الرقمية على الصورة",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/POSTAPOCALYPSE",
+    "desc": "إنشاء عوالم مهجورة بعد كارثة أو نهاية العالم",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/ICEVERSION",
+    "desc": "تجميد كل شيء وتحويله إلى عالم جليدي",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/UNDERWATER",
+    "desc": "إغراق المشهد وجعله تحت الماء",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/FUTUREVERSION",
+    "desc": "تحويل عالم اليوم إلى المستقبل",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/CYBERPUNK",
+    "desc": "التحويل إلى مشهد مدينة سايبربانك مستقبلية",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/WEATHERCHANGE",
+    "desc": "إظهار المشهد بطقس مختلف",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/TIMETRAVEL",
+    "desc": "نقل المشهد إلى حقبة زمنية أخرى",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/AGING",
+    "desc": "إظهار تغير العنصر عبر العقود والتقدم في العمر",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/satellite",
+    "desc": "إظهار المشهد من منظور الأقمار الصناعية العلوية",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/night",
+    "desc": "تحويل المشهد النهاري إلى مشهد ليلي",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/rain",
+    "desc": "إضافة أجواء ومؤثرات المطر إلى المشهد",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/season",
+    "desc": "تغيير الفصل الموسمي للمشهد (ربيع، صيف، خريف، شتاء)",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/cinematic",
+    "desc": "إضفاء إضاءة وتكوين بصري سينمائي احترافي",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/restore",
+    "desc": "ترميم الصور القديمة أو التالفة واستعادة وضوحها",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/remove",
+    "desc": "إزالة عناصر أو أجسام غير مرغوبة من الصورة",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/logo",
+    "desc": "تصميم أو توليد شعار بصري",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/mockup",
+    "desc": "عرض التصميم ضمن نموذج معاينة واقعي (منتج، شاشة، مطبوعات)",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/background",
+    "desc": "تغيير أو معالجة خلفية الصورة",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/hdr",
+    "desc": "موازنة الإضاءة والتفاصيل في الظلال والهايلايت بنطاق ديناميكي واسع",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/depth",
+    "desc": "إبراز العمق البصري وعزل المستويات الأمامية عن الخلفية",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/isolate",
+    "desc": "عزل العنصر الرئيسي عن باقي الخلفية",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/vintage",
+    "desc": "منح الصورة طابعاً كلاسيكياً قديماً",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/sky",
+    "desc": "استبدال أو تعديل السماء في المشهد",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/doubleexposure",
+    "desc": "دمج صورتين أو مشهدين بتأثير التعريض المزدوج",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/headshot",
+    "desc": "إنشاء صورة شخصية احترافية للوجه والكتفين",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/enhance",
+    "desc": "تحسين جودة الصورة ووضوحها وتفاصيلها",
+    "cat": "Advanced Image and Design"
+  },
+  {
+    "cmd": "/human",
+    "desc": "كتابة طبيعية شبيهة بأسلوب البشر",
+    "cat": "Writing and Content"
+  },
+  {
+    "cmd": "/brief",
+    "desc": "أقصر إجابة ممكنة",
+    "cat": "Writing and Content"
+  },
+  {
+    "cmd": "/summarize",
+    "desc": "تلخيص المحتوى الطويل",
+    "cat": "Writing and Content"
+  },
+  {
+    "cmd": "/translate",
+    "desc": "الترجمة إلى أي لغة",
+    "cat": "Writing and Content"
+  },
+  {
+    "cmd": "/improve",
+    "desc": "تحسين القواعد اللغوية والوضوح",
+    "cat": "Writing and Content"
+  },
+  {
+    "cmd": "/simplify",
+    "desc": "جعل الفكرة أسهل للفهم",
+    "cat": "Writing and Content"
+  },
+  {
+    "cmd": "/expand",
+    "desc": "التوسع وإضافة مزيد من التفاصيل",
+    "cat": "Writing and Content"
+  },
+  {
+    "cmd": "/compare",
+    "desc": "مقارنة الإيجابيات والسلبيات",
+    "cat": "Writing and Content"
+  },
+  {
+    "cmd": "/list",
+    "desc": "إنشاء قائمة أو نقاط مرتبة",
+    "cat": "Writing and Content"
+  },
+  {
+    "cmd": "/table",
+    "desc": "التحويل إلى تنسيق جدول",
+    "cat": "Writing and Content"
+  },
+  {
+    "cmd": "/outline",
+    "desc": "إنشاء مخطط أو هيكل تنظيمي",
+    "cat": "Writing and Content"
+  },
+  {
+    "cmd": "/promptengineer",
+    "desc": "تحسين أي برومبت أو أمر",
+    "cat": "Writing and Content"
+  },
+  {
+    "cmd": "/ask",
+    "desc": "طرح سؤال أو طلب استفسار مباشر",
+    "cat": "Writing and Content"
+  },
+  {
+    "cmd": "/how-to-use",
+    "desc": "شرح طريقة الاستخدام خطوة بخطوة",
+    "cat": "Writing and Content"
+  },
+  {
+    "cmd": "/ceo",
+    "desc": "تحليل بعقلية المؤسس أو المدير التنفيذي",
+    "cat": "Business and Management"
+  },
+  {
+    "cmd": "/strategy",
+    "desc": "وضع التخطيط طويل المدى",
+    "cat": "Business and Management"
+  },
+  {
+    "cmd": "/copywriter",
+    "desc": "نصوص تسويقية مقنعة",
+    "cat": "Business and Management"
+  },
+  {
+    "cmd": "/viral",
+    "desc": "أفكار محتوى عالية التفاعل والانتشار",
+    "cat": "Business and Management"
+  },
+  {
+    "cmd": "/seo",
+    "desc": "محتوى محسّن لمحركات البحث",
+    "cat": "Business and Management"
+  },
+  {
+    "cmd": "/brainstorm",
+    "desc": "توليد أفكار إبداعية",
+    "cat": "Business and Management"
+  },
+  {
+    "cmd": "/expert",
+    "desc": "إجابات بمستوى خبير أو متخصص",
+    "cat": "Education and Training"
+  },
+  {
+    "cmd": "/teacher",
+    "desc": "شرح واضح وبسيط",
+    "cat": "Education and Training"
+  },
+  {
+    "cmd": "/eli5",
+    "desc": "شرح مبسط جداً كما لو كنت في الخامسة من العمر",
+    "cat": "Education and Training"
+  },
+  {
+    "cmd": "/research",
+    "desc": "وضع البحث المتعمق",
+    "cat": "Education and Training"
+  },
+  {
+    "cmd": "/critic",
+    "desc": "اكتشاف نقاط الضعف والعيوب",
+    "cat": "Education and Training"
+  },
+  {
+    "cmd": "/motivate",
+    "desc": "الحصول على تحفيز وإلهام",
+    "cat": "Education and Training"
+  },
+  {
+    "cmd": "/code",
+    "desc": "كتابة كود برمجي بأي لغة",
+    "cat": "Programming and Development"
+  },
+  {
+    "cmd": "/debug",
+    "desc": "اكتشاف أخطاء الكود البرمجي وإصلاحها",
+    "cat": "Programming and Development"
+  },
+  {
+    "cmd": "/explaincode",
+    "desc": "شرح الكود البرمجي سطراً بسطر",
+    "cat": "Programming and Development"
+  },
+  {
+    "cmd": "/email",
+    "desc": "كتابة رسائل بريد إلكتروني احترافية",
+    "cat": "Writing and Content"
+  },
+  {
+    "cmd": "/coverletter",
+    "desc": "كتابة خطاب تغطية",
+    "cat": "Writing and Content"
+  },
+  {
+    "cmd": "/interview",
+    "desc": "التحضير لأسئلة وأجوبة المقابلات",
+    "cat": "Writing and Content"
+  }
+]
